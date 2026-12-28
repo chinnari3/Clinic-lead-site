@@ -40,7 +40,7 @@ export async function notifyOwner(lead: Lead) {
                   email: lead.email,
                   name: lead.name,
                 },
-                subject:  'New lead: ${lead.name}',
+                subject:  `New lead: ${lead.name}`,
                 htmlContent: `
                   <h2>New Website Lead</h2>
                   <p><b>Lead Number:</b> ${lead.id}</p>
