@@ -13,3 +13,9 @@ Task-4
 - If Brevo email sending fails, the lead remains saved.
 - The email_sent field remains false.
 - Email errors are handled without losing lead data.
+
+Task-5
+- The admin token is visible in the browser after entering it.
+- The page does not have proper user login authentication.
+- It needs HTTPS and secure authentication before giving it to a real client.
+- Add rate limiting and secure session management.
